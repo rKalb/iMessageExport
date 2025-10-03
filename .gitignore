@@ -1,0 +1,18 @@
+# Temp + editor files
+*.swp
+*.bak
+*.tmp
+*.db
+.DS_Store
+
+# Extracted output files (TSV, Markdown, PDF) — ignore everything except README.md
+*.tsv
+*.md
+*.pdf
+
+# Keep the main README file
+!README.md
+
+# SQLite or export scratch files
+/tmp/chat.*.backup.db
+/tmp/imsg_rows.*.tsv
